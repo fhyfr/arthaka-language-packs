@@ -1,0 +1,47 @@
+{
+  "contract": 1,
+  "packs": [
+    {
+      "locale": "zh-Hans",
+      "revision": 1,
+      "path": "v1/zh-Hans/1.json",
+      "bytes": 50355,
+      "sha256": "155b514aed65ce34e58c608b36534dbdd46e06d4cf9de2ee7efb4828bbe8b92c"
+    },
+    {
+      "locale": "zh-Hant",
+      "revision": 1,
+      "path": "v1/zh-Hant/1.json",
+      "bytes": 50427,
+      "sha256": "b9fb1d0b3e93bceab230193f9529a293a9577753ef14ec79b008494aff5b9d53"
+    },
+    {
+      "locale": "ja",
+      "revision": 1,
+      "path": "v1/ja/1.json",
+      "bytes": 60724,
+      "sha256": "cae9176fddeb158b5885ab7074e5c9f57684d22ab43ead18c7013b01c5ca42ed"
+    },
+    {
+      "locale": "th",
+      "revision": 1,
+      "path": "v1/th/1.json",
+      "bytes": 91097,
+      "sha256": "09fd1c4f617cce45fe0b06033194d2e661c8886a37011a280f07b19d388d2c3b"
+    },
+    {
+      "locale": "ko",
+      "revision": 1,
+      "path": "v1/ko/1.json",
+      "bytes": 56519,
+      "sha256": "0a94347d7608f0ec1a9469d2ed094d465fc665aec3df2f64c64c79bd16a4e11a"
+    },
+    {
+      "locale": "ar",
+      "revision": 1,
+      "path": "v1/ar/1.json",
+      "bytes": 70110,
+      "sha256": "6fc2169840ed0e4ff9f3f8c6e0f7a88541dcaf75a0f93148b4b17960f6d11753"
+    }
+  ]
+}
